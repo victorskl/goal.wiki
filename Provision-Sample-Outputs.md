@@ -311,6 +311,6 @@ tmpfs           799M     0  799M   0% /run/user/1000
 
 ```
 
-![nectar_team1_volume_provision.jpg](https://www.dropbox.com/s/pr781dgeadmowum/nectar_team1_volume_provision.jpg?dl=0)
+![nectar_team1_volume_provision.jpg](https://www.dropbox.com/s/pr781dgeadmowum/nectar_team1_volume_provision.jpg?raw=1)
 
 
